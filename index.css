@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1{
+    height: 70px;
+    text-align: center;
+    line-height: 70px;
+    letter-spacing: 2.5px;
+    font-family: system-ui;
+    background-color: #04508e;
+    color: white;
+}
+h1:hover{
+    background-color: black;
+    color: red;
+}
+body{
+    width: 100%;
+}
+.main-body{
+    display: flex;
+    padding-left: 140px;
+    background-image: url(mount.jpg);
+    background-size: 1300px 500px;
+    background-repeat: no-repeat;
+}
+.container{
+    height: 370px;
+    width: 250px;
+    border: 2px solid black;
+    margin: 40px;
+    border-radius: 20px;
+    background-color: white;
+    transform: rotate(330deg);
+    box-shadow: 10px 5px blue;
+    animation: rotate  12s linear 5s infinite;
+}        
+ .container:hover{
+    transform: rotate(360deg);
+    box-shadow: 10px 10px rgb(52, 52, 53);
+    background-color: rgb(157, 177, 207);
+}
+.bg-img1{
+    background-image: url(sun.jpg);
+    background-repeat: no-repeat;
+    width: 246px;
+    height: 130px;
+    border-radius: 20px;
+}
+.profile-img1{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    margin: 75px;
+    border: 2px solid rgb(83, 2, 141);
+}
+h3{
+    padding-top: 45px;
+    text-align: center;
+}
+p{
+    font-size: 15px;
+    text-align: center;
+    padding: 5px;
+}
+p:hover{
+    color: blue;
+}
+button{
+    height: 30px;
+    width: 140px;
+    background-color: blue;
+    border-radius: 10px;
+    position: relative;
+    left: 55px;
+    color: white;
+    margin-bottom: 10px;
+}
+button:hover{
+    background-color: blueviolet;
+    color: black;
+}
+.icons{
+    text-align: center;
+    font-size: 20px;
+}
+.icons span{
+    color: blue;
+    padding: 8px;
+}
+.bg-img2{
+    background-image: url(water.jpg);
+    background-repeat: no-repeat;
+    width: 246px;
+    height: 130px;
+    border-radius: 20px;
+}
+.profile-img2{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    margin: 75px;
+    border: 2px solid rgb(133, 5, 5);
+}    
+.bg-img3{
+    background-image: url(green.jpg);
+    background-repeat: no-repeat;
+    width: 246px;
+    height: 130px;
+    border-radius: 20px;
+}
+.profile-img3{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    margin: 75px;
+    border: 2px solid blue
+}
+h2{
+    height: 70px;
+    text-align: center;
+    line-height: 70px;
+    letter-spacing: 2.5px;
+    font-family: system-ui;
+    background-color: #04508e;
+    color: white;
+}
+h2:hover{
+    background-color: black;
+    color: red;
+}
